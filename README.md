@@ -13,7 +13,7 @@ Cada proyecto combina tres cosas:
 | # | Proyecto | Área | Estado |
 |---|----------|------|--------|
 | 01 | [Valuación de opciones: Black-Scholes y Monte Carlo](projects/01-black-scholes-monte-carlo) | Derivados | ✅ Completado |
-| 02 | Pairs trading con cointegración | Trading estadístico | Planeado |
+| 02 | [Pairs trading con cointegración](projects/02-pairs-trading) | Trading estadístico | ✅ Completado |
 | 03 | Optimización de portafolios (Markowitz) | Gestión de portafolios | Planeado |
 | 04 | Value at Risk y Expected Shortfall | Riesgo de mercado | Planeado |
 | 05 | Modelado de volatilidad (GARCH) | Riesgo de mercado | Planeado |
@@ -34,7 +34,7 @@ Financial-Engineering/
 └── projects/       # un directorio por proyecto: notebook, código y README propio
 ```
 
-Cada proyecto se desarrolla en su propia rama (`proyecto-XX-nombre`) y se integra a `main` al terminarse.
+Cada proyecto vive en su propia carpeta dentro de `projects/`, con un README que resume sus resultados principales.
 
 ## Cómo ejecutar
 
