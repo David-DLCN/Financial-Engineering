@@ -2,6 +2,7 @@
 
 Estrategia de *pairs trading* evaluada con un protocolo riguroso: los pares se seleccionan con pruebas de cointegración en un periodo de **formación** (2021-2023) y la estrategia se evalúa **fuera de muestra** (2024-2025), con costos de transacción y análisis de riesgo.
 
+📄 **Reporte de hallazgos:** [`REPORTE.md`](REPORTE.md)  
 📓 **Notebook:** [`pairs_trading.ipynb`](pairs_trading.ipynb)
 
 ## Qué se hace
@@ -23,7 +24,7 @@ Estrategia de *pairs trading* evaluada con un protocolo riguroso: los pares se s
 
 | Z-score | Sharpe en formación | Sharpe en prueba |
 |---|---|---|
-| Estático | 2.96 | −0.13 |
+| Estático | 2.96 | −0.12 |
 | Móvil (60 días) | 1.09 | 0.63 |
 
 * **Neutralidad al mercado:** la beta contra SPY es 0.02 en el periodo de prueba.
@@ -35,7 +36,9 @@ Estrategia de *pairs trading* evaluada con un protocolo riguroso: los pares se s
 
 ```
 02-pairs-trading/
+├── REPORTE.md             # reporte ejecutivo de hallazgos y riesgos
 ├── pairs_trading.ipynb    # análisis completo con teoría, código y gráficos
+├── figures/               # figuras usadas en el reporte
 ├── pairs.py               # selección de pares, señales, backtest y métricas
 └── tests/test_pairs.py    # 8 pruebas automáticas con datos sintéticos (pytest)
 ```

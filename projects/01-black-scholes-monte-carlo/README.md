@@ -2,6 +2,7 @@
 
 Valuación de opciones europeas con la fórmula cerrada de Black-Scholes y con simulación Monte Carlo. El proyecto mide el error de la simulación, lo reduce con técnicas de reducción de varianza y aplica el método a una opción asiática aritmética, que no tiene fórmula cerrada.
 
+📄 **Reporte de hallazgos:** [`REPORTE.md`](REPORTE.md)  
 📓 **Notebook:** [`black_scholes_monte_carlo.ipynb`](black_scholes_monte_carlo.ipynb)
 
 ## Qué se hace
@@ -31,7 +32,9 @@ Parámetros: $S_0 = 100$, $K = 105$, $r = 5\%$, $\sigma = 20\%$, $T = 1$ año.
 
 ```
 01-black-scholes-monte-carlo/
+├── REPORTE.md                        # reporte ejecutivo de hallazgos y riesgos
 ├── black_scholes_monte_carlo.ipynb   # análisis completo con teoría, código y gráficos
+├── figures/                          # figuras usadas en el reporte
 ├── pricing.py                        # funciones de valuación reutilizables
 └── tests/test_pricing.py             # 15 pruebas automáticas (pytest)
 ```
