@@ -12,7 +12,7 @@ Cada proyecto combina tres cosas:
 
 | # | Proyecto | Área | Estado |
 |---|----------|------|--------|
-| 01 | [Valuación de opciones: Black-Scholes y Monte Carlo](projects/01-black-scholes-monte-carlo) | Derivados | En desarrollo |
+| 01 | [Valuación de opciones: Black-Scholes y Monte Carlo](projects/01-black-scholes-monte-carlo) | Derivados | ✅ Completado |
 | 02 | Pairs trading con cointegración | Trading estadístico | Planeado |
 | 03 | Optimización de portafolios (Markowitz) | Gestión de portafolios | Planeado |
 | 04 | Value at Risk y Expected Shortfall | Riesgo de mercado | Planeado |
